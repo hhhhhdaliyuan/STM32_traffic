@@ -1,0 +1,23 @@
+﻿# Build outputs
+Project/Objects/
+Project/Listings/
+Project/DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.htm
+*.lnp
+*.sct
+*.bak
+*.dep
+*.build_log.htm
+
+# IDE user files
+*.uvguix.*
+*.uvoptx
+
+# OS
+Thumbs.db
+.DS_Store
